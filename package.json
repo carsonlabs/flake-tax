@@ -1,0 +1,46 @@
+{
+  "name": "flake-tax",
+  "version": "1.0.0",
+  "description": "Scan your codebase for fragile API calls and find out how many failures you're shipping to production",
+  "type": "module",
+  "bin": {
+    "flake-tax": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/cli.js', 0o755)\"",
+    "dev": "tsx src/cli.ts",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "reliability",
+    "resilience",
+    "api",
+    "fetch",
+    "retry",
+    "timeout",
+    "circuit-breaker",
+    "flaky",
+    "scanner",
+    "cli"
+  ],
+  "author": "Freedom Engineers <hello@freedomengineers.tech>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carsonlabs/flake-tax"
+  },
+  "homepage": "https://github.com/carsonlabs/flake-tax",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
